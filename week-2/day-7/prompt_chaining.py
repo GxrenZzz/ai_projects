@@ -12,7 +12,7 @@ if not api_key:
 
 client = Groq(api_key=api_key)
 
-model = model = "openai/gpt-oss-120b"
+model = "openai/gpt-oss-120b"
 
 JD="""
 We are hiring a Backend Python Developer.
